@@ -11,7 +11,7 @@ Open to Senior or Lead Mobile Engineer roles, remote or with relocation. → [Li
 
 #### Agentic engineering
 
-This work lives in private company repos, so here is what I built:
+This work lives in private company repos, so here is what I built. A public, working version of the setup is in [ai-dlc-flutter-playbook](https://github.com/NerdFaisal404/ai-dlc-flutter-playbook).
 
 | What | Where | Detail |
 | --- | --- | --- |
@@ -26,6 +26,7 @@ Tools: Claude Code · Cursor · Codex · MCP
 
 #### Public projects
 
+- [ai-dlc-flutter-playbook](https://github.com/NerdFaisal404/ai-dlc-flutter-playbook): my agentic setup as a working repo. One AGENTS.md for Claude Code, Cursor and Codex, a Light/Standard/Deep risk workflow, domain skills, specialist agents and skill evals in CI, on a fictional Flutter POS rules engine.
 - [offline-first-mobile-app](https://github.com/NerdFaisal404/offline-first-mobile-app): Flutter offline-first sync with conflict resolution when several POS devices edit the same item while offline.
 - [mlkit-learning](https://github.com/NerdFaisal404/mlkit-learning): voice expense tracker. Regex parsing on the device first, Gemini only when confidence is low.
 
