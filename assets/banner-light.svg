@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Faisal Ahmed. AI-Native Product Engineer. Mobile-first, full-stack, Certified Scrum Product Owner.">
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8250DF"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="1199" height="319" rx="14" fill="#FFFFFF" stroke="#D0D7DE"/>
+<rect x="64" y="70" width="44" height="4" rx="2" fill="#8250DF"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<text x="64" y="104" font-size="17" font-weight="600" letter-spacing="3.5" fill="#656D76">FAISAL AHMED</text>
+<text x="62" y="162" font-size="46" font-weight="700" fill="#1F2328">AI-Native Product Engineer</text>
+<text x="64" y="204" font-size="21" fill="#424A53">Mobile-first · Full-stack · Certified Scrum Product Owner</text>
+<text x="64" y="250" font-size="17" fill="#656D76">From the customer's problem to a shipped product,</text>
+<text x="64" y="274" font-size="17" fill="#656D76">with AI agents in the loop and a human owning the decisions.</text>
+<circle cx="1000" cy="160" r="95" fill="none" stroke="#D8B9FF" stroke-width="1" stroke-dasharray="2 6"/>
+<path d="M1058.5 85.1 A95 95 0 0 1 1092.2 137.0" fill="none" stroke="#8250DF" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M1092.2 183.0 A95 95 0 0 1 1058.5 234.9" fill="none" stroke="#8250DF" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M941.5 234.9 A95 95 0 0 1 907.8 183.0" fill="none" stroke="#8250DF" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M907.8 137.0 A95 95 0 0 1 941.5 85.1" fill="none" stroke="#8250DF" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="944.0" y="48" width="112" height="34" rx="17" fill="#F6F8FA" stroke="#8250DF" stroke-width="1.5"/>
+<text x="1000" y="70.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1F2328">Customer</text>
+<rect x="1039.0" y="143" width="112" height="34" rx="17" fill="#F6F8FA" stroke="#8250DF" stroke-width="1.5"/>
+<text x="1095" y="165.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1F2328">Product</text>
+<rect x="944.0" y="238" width="112" height="34" rx="17" fill="#F6F8FA" stroke="#8250DF" stroke-width="1.5"/>
+<text x="1000" y="260.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1F2328">Code</text>
+<rect x="849.0" y="143" width="112" height="34" rx="17" fill="#F6F8FA" stroke="#8250DF" stroke-width="1.5"/>
+<text x="905" y="165.5" text-anchor="middle" font-size="15" font-weight="600" fill="#1F2328">Business</text>
+<text x="1000" y="157" text-anchor="middle" font-size="14" font-weight="700" fill="#8250DF">AI agents</text>
+<text x="1000" y="176" text-anchor="middle" font-size="12.5" fill="#656D76">in the loop</text>
+</g>
+</svg>
