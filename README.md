@@ -5,7 +5,7 @@
 
 I build products end to end. I start with the customer and the business case, decide what is worth building, then build and ship it myself across mobile, web and backend. AI agents do a lot of the typing; I own the decisions.
 
-10+ years of production mobile work (POS, payments, consumer apps) · Certified Scrum Product Owner · 25+ products and tools built in 2026 · 1,900+ contributions this year
+10+ years of production mobile work (POS, payments, consumer apps) · Certified Scrum Product Owner · 25+ products and tools built in 2026 · 6 apps live on Google Play · 100 pull requests to projects I don't own, including Flutter · 2,100+ contributions in the last year
 
 ![CSPO](https://img.shields.io/badge/Scrum_Alliance-CSPO-8250DF?style=flat-square)
 ![A-CSD](https://img.shields.io/badge/Scrum_Alliance-A--CSD-8250DF?style=flat-square)
@@ -66,18 +66,24 @@ Most of these repos are private. I'm happy to walk you through any of them.
 | **Blinto Marketing OS** | Multi-tenant marketing operations for growth agencies: agent teams under human leads, human-reviewed campaigns and usage controls. | TypeScript |
 | **Boli for macOS** | Dictation for Bangla, Banglish and English that runs on the device. Nothing goes to the cloud. | Swift · local speech models |
 | **Reel Studio** | Native macOS reel editor with offline production and frame-accurate FFmpeg export. | Swift · FFmpeg |
+| **JonakiShot** | Native offline screen capture, recording, editing and export for macOS and Windows. | Swift |
+| **Kheya Studio** | A macOS studio for English-to-Bangla learning reels and IELTS Speaking practice. | Swift |
+| **app-social-growth-skills** | An agent skill that turns a Google Play app into localized, region-timed Pinterest, X and Instagram posts, renders the images and schedules them. [Public repo](https://github.com/NerdFaisal404/app-social-growth-skills) | Python · Claude Code |
 
-**Apps from my studio, GNGTech Studio**
+**Apps from my studio, GNG Tech Studio** · [6 apps live on Google Play](https://play.google.com/store/apps/dev?id=8449310898275657078)
 
 | Product | Who it's for and what it does | Stack |
 | --- | --- | --- |
-| **DocumentFit** | Prepares PDFs for applications on the device: page review, file-size checks, and a Pro plan through RevenueCat. | Flutter |
-| **Smudge: Kids Coloring Book** | A coloring app for kids, live on Google Play. | Android |
+| **[DocumentFit](https://play.google.com/store/apps/details?id=com.gngtech.documentfit)** | Prepares PDFs for applications on the device: page review, file-size checks, and a Pro plan through RevenueCat. Live on Google Play. | Flutter |
+| **[Smudge: Kids Coloring Games](https://play.google.com/store/apps/details?id=art.smudge.coloring)** | An offline coloring book for kids: 239 pictures, magic brushes and stickers. No ads, no in-app purchases, no tracking. Live on Google Play. | Android · Java |
+| **Jonaki** | A private, on-device AI mood journal, iOS first. | Flutter |
+| **Jonaki Menu** | A recipe keeper and meal log for iPhone, from PRD and design to app code. | SwiftUI |
 | **ReelFlow** | Turns saved workout and yoga reels into follow-along routines on iPhone. | Flutter |
 | **Private Video Archive** | Offline video compression, encrypted archives and recovery on iPhone. | iOS |
 | **Boli** | Bangla-first English speaking practice for Bangladesh, built from product requirements, a curriculum and usability tests. | Flutter |
 | **Tools for small businesses** | TipLedger for restaurant staff, ShiftSmart for nurses, ExtraWork for contractors, SeatPrint for event planners, Margin Calculator for independent sellers. Each one does one job for one kind of worker. | Flutter |
-| **Puzzle games** | MicroLogic Quest, Rule Shift Lab, Dispatch Desk, Faultline Pro, Purrwheel Express and Mind Mix Arcade. Offline, on iPhone and Android, with in-app purchases through RevenueCat. | Flutter |
+| **Puzzle games** | Live on Google Play: [MicroLogic](https://play.google.com/store/apps/details?id=com.gngtech.micrologicquest), [Rule Shift Lab](https://play.google.com/store/apps/details?id=com.gngtech.rule_shift_lab), [FAULTLINE PRO](https://play.google.com/store/apps/details?id=com.gngtech.falultline) and [Purrwheel Express](https://play.google.com/store/apps/details?id=com.gngtech.purrwheel). In development: Dispatch Desk and Mind Mix Arcade. Offline, no ads, localized (up to 13 languages, including Arabic and Turkish), with one-time unlocks and subscriptions through RevenueCat. | Flutter |
+| **3D games** | Japan Circuit, an offline 3D racing game, and Comedy Journey, a Bengali and English 3D comedy adventure with branching stories. | Godot · JavaScript |
 | **JTA Holidays** | Website and admin panel for a travel agency. [Live site](https://jta-holidays.vercel.app) | Next.js · MySQL |
 
 ## Agentic engineering at work
@@ -95,14 +101,21 @@ This was done in private company repos. A public, working version of the setup i
 
 ## Open source
 
-- **[Tilawa](https://github.com/yazinsai/tilawa)**, which follows Quran recitation from the microphone and flags mistakes. I made a stalled microphone start recoverable, stopped listening after 30 seconds of silence, let the SDK take memorization ranges that cross surahs, made omission confirmation configurable, and clarified the word-verifier docs. 3 merged, 5 in review.
+100 pull requests to projects I don't own. Highlights from December 2026 ([see all](https://github.com/search?q=author%3ANerdFaisal404+is%3Apr+-user%3ANerdFaisal404&type=pullrequests)):
+
+- **[Flutter](https://github.com/flutter/flutter)**, 8 pull requests in review across the framework and `flutter_tools`: a double detach when a two-dimensional viewport is removed ([#199279](https://github.com/flutter/flutter/pull/199279)), deactivated focus nodes staying in their former scope ([#199273](https://github.com/flutter/flutter/pull/199273)), revealing a read-only text field when it receives focus ([#199270](https://github.com/flutter/flutter/pull/199270)), keeping the focal point when wheel zoom interrupts a pan fling ([#199269](https://github.com/flutter/flutter/pull/199269)), and direct App Store uploads in `flutter build ipa` ([#199271](https://github.com/flutter/flutter/pull/199271)).
+- **[Tilawa](https://github.com/yazinsai/tilawa)**, which follows Quran recitation from the microphone and flags mistakes. I made a stalled microphone start recoverable, handled microphone permission granted during startup, stopped listening after 30 seconds of silence, let the SDK take memorization ranges that cross surahs, made omission confirmation configurable, and clarified the word-verifier docs. 8 merged, 4 in review (shared runtime sessions, cross-surah passages, word alignment evidence, omission timing during the basmala).
+- **[Finamp](https://github.com/finamp-app/finamp)**, the Jellyfin music player. 14 pull requests, 1 merged (the desktop application ID for Wayland windows); in review: disc navigation for multi-disc albums, selectable lyrics, playing the selected song from Android Auto search, finding offline albums by saved artist credits, and recovering from failed downloads.
+- **[flutter_scene](https://github.com/bdero/flutter_scene)**, 3D rendering for Flutter. 7 pull requests in review, including world-space triplanar base color for PBR materials, depth-scaled hit ranges for screen-space reflections, and packaging the editor for Intel Macs.
+- **[Anx Reader](https://github.com/Anxcye/anx-reader)**: fixed bookmarks for scanned PDF pages (in review).
 - **[Mawaqit TV translations](https://github.com/mawaqit/mawaqit-tv-l10n)**, for the prayer-times screens in mosques. I fixed Arabic azkar counts in five locales, guarded the Crowdin sync against duplicate Kurdish azkar, and added Friday khutbah strings in English, Arabic and French. 3 in review.
 - Earlier merged fixes in [result](https://github.com/higorlapa/result), [E-commerce-Complete-Flutter-UI](https://github.com/abuanwar072/E-commerce-Complete-Flutter-UI) and [MediaPicker](https://github.com/alhazmy13/MediaPicker).
 
 **My public repos**
 
 - [ai-dlc-flutter-playbook](https://github.com/NerdFaisal404/ai-dlc-flutter-playbook): my agentic setup as a working repo. One AGENTS.md for Claude Code, Cursor and Codex, a Light/Standard/Deep risk workflow, specialist agents and skill evals in CI.
-- [android-release-skills](https://github.com/NerdFaisal404/android-release-skills): Codex and Claude Code skills for Google Play releases, localized store assets and RevenueCat.
+- [mobile-release-skills](https://github.com/NerdFaisal404/mobile-release-skills): Codex and Claude Code skills for Android and iOS releases: Google Play, TestFlight, localized store assets and RevenueCat.
+- [app-social-growth-skills](https://github.com/NerdFaisal404/app-social-growth-skills): an agent skill that plans, renders and schedules localized Pinterest, X and Instagram posts for a Google Play app, timed to each region's peak hours.
 - [flutter-revenuecat-stores-skill](https://github.com/NerdFaisal404/flutter-revenuecat-stores-skill): an agent skill for Flutter subscriptions on Google Play and the App Store.
 - [etsy-jewelry-skills](https://github.com/NerdFaisal404/etsy-jewelry-skills): Claude and Codex skills for Etsy listings and product photography.
 - [Byte to Breach](https://github.com/NerdFaisal404/Security-Guide): an interactive first course in cyber security, with animated lessons, small labs and quizzes.
